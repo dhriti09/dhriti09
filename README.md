@@ -13,7 +13,9 @@
 <img src="https://img.shields.io/badge/India-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 
 <br><br>
-
+<a href="https://www.youtube.com/@utkriti_20">
+<img src="https://img.shields.io/badge/Youtube-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 <a href="https://dhriti09.netlify.app/index.html">
 <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
